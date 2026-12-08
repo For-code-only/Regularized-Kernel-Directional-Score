@@ -1,7 +1,6 @@
 {
   "experiment_id": "rkds_paper_experiments_v2",
   "files": {
-    ".gitignore": "7be82c5e4ba6dfd2f9c4568196c4a35ff95e3199bcec196c8c5928e93429c55e",
     "README.md": "8b29926cccf1c7064d68ce4453e5e68e5a5b4579937aec8b9255ab99e2dfd916",
     "THIRD_PARTY_NOTICES.md": "9c9c4ff4a0b9b26f671ee54964afb5c129e19109b4e5795d4303b268a91994f4",
     "config/krr_settings.json": "62a9849850d132a368631ab211604e03705b5c3231dd7125393e78e8cd012da8",
